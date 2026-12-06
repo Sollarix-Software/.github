@@ -14,6 +14,11 @@
   интеграции с инфраструктурой SollarixMC и управления жизненным циклом серверов.
 - [Folia](https://github.com/Sollarix-Software/Folia) — форк Folia, используемый
   для совместимости и работы с региональной многопоточностью.
+- [mcfriend-advanced](https://github.com/Sollarix-Software/mcfriend-advanced) — развитие
+  мода «Боря» (mcfriend) для Minecraft: общий код и порты на Fabric, Forge и NeoForge
+  1.21.1, Forge 1.20.1 и 1.16.5. Оригинальный мод создан DoNila; форк продолжает линию
+  norwenkenji/mcfriend и Kenshelent/mcfriend. Проект некоммерческий, по условию автора
+  мод не монетизируется.
 - [.github](https://github.com/Sollarix-Software/.github) — общие материалы и
   инструменты организации, включая установщик self-hosted GitHub Actions runner.
 
